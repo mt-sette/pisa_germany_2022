@@ -21,3 +21,6 @@ notebook/
 
 # Marimo
 __marimo__/
+
+# Streamlit
+*.streamlit/
